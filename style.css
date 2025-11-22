@@ -1,0 +1,49 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+#heading{
+    background-color:rgb(21, 73, 219);
+    color:rgb(32, 194, 140);
+    text-align: center;
+    padding: 5px 0;
+
+}
+
+
+#jokeBox{
+   width:500px;
+   height:atuo;
+   margin:20px atuo;
+   text-align:center;
+   border:1px solid red;
+   padding:15px;
+   border-radius:10px;
+}
+
+p{
+    margin:10px;
+    padding:10px;
+}
+
+#setup{
+    color: rgb rgb(108, 214, 108)
+}
+
+#punchline{
+    color:blueviolet;
+}
+
+#newjokeButton{
+    padding:5px 10px;
+    background-color:rgb(66, 218, 152);
+    color:aquamarine;
+    border:1px solid rgb(206, 40, 40);
+    border-radius:5px;
+}
+
+#newjokeButton:hover{
+    background-color:rgb(205, 45, 197);
+    color:brown
+}
